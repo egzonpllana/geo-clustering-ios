@@ -1,0 +1,110 @@
+{
+  "": {
+    "swift-dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/primary.swiftdeps"
+  },
+  "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/Sources/GeoClusteringSDK/AutoImport/ChainExpansionService.swift": {
+    "dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ChainExpansionService.d",
+    "object": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ChainExpansionService.swift.o",
+    "swiftmodule": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ChainExpansionService~partial.swiftmodule",
+    "swift-dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ChainExpansionService.swiftdeps",
+    "diagnostics": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ChainExpansionService.dia"
+  },
+  "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/Sources/GeoClusteringSDK/AutoImport/ChainExpansionServicing.swift": {
+    "dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ChainExpansionServicing.d",
+    "object": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ChainExpansionServicing.swift.o",
+    "swiftmodule": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ChainExpansionServicing~partial.swiftmodule",
+    "swift-dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ChainExpansionServicing.swiftdeps",
+    "diagnostics": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ChainExpansionServicing.dia"
+  },
+  "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/Sources/GeoClusteringSDK/Models/ChainExpansionResult.swift": {
+    "dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ChainExpansionResult.d",
+    "object": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ChainExpansionResult.swift.o",
+    "swiftmodule": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ChainExpansionResult~partial.swiftmodule",
+    "swift-dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ChainExpansionResult.swiftdeps",
+    "diagnostics": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ChainExpansionResult.dia"
+  },
+  "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/Sources/GeoClusteringSDK/Models/ClusteringConfiguration.swift": {
+    "dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ClusteringConfiguration.d",
+    "object": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ClusteringConfiguration.swift.o",
+    "swiftmodule": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ClusteringConfiguration~partial.swiftmodule",
+    "swift-dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ClusteringConfiguration.swiftdeps",
+    "diagnostics": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ClusteringConfiguration.dia"
+  },
+  "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/Sources/GeoClusteringSDK/Models/ClusteringPhase.swift": {
+    "dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ClusteringPhase.d",
+    "object": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ClusteringPhase.swift.o",
+    "swiftmodule": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ClusteringPhase~partial.swiftmodule",
+    "swift-dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ClusteringPhase.swiftdeps",
+    "diagnostics": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/ClusteringPhase.dia"
+  },
+  "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/Sources/GeoClusteringSDK/Models/GeoCity.swift": {
+    "dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoCity.d",
+    "object": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoCity.swift.o",
+    "swiftmodule": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoCity~partial.swiftmodule",
+    "swift-dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoCity.swiftdeps",
+    "diagnostics": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoCity.dia"
+  },
+  "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/Sources/GeoClusteringSDK/Models/GeoCluster.swift": {
+    "dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoCluster.d",
+    "object": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoCluster.swift.o",
+    "swiftmodule": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoCluster~partial.swiftmodule",
+    "swift-dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoCluster.swiftdeps",
+    "diagnostics": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoCluster.dia"
+  },
+  "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/Sources/GeoClusteringSDK/Models/GeoTemporalItem.swift": {
+    "dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoTemporalItem.d",
+    "object": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoTemporalItem.swift.o",
+    "swiftmodule": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoTemporalItem~partial.swiftmodule",
+    "swift-dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoTemporalItem.swiftdeps",
+    "diagnostics": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoTemporalItem.dia"
+  },
+  "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/Sources/GeoClusteringSDK/Services/GeoNamesService.swift": {
+    "dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoNamesService.d",
+    "object": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoNamesService.swift.o",
+    "swiftmodule": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoNamesService~partial.swiftmodule",
+    "swift-dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoNamesService.swiftdeps",
+    "diagnostics": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoNamesService.dia"
+  },
+  "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/Sources/GeoClusteringSDK/Services/GeoNamesServicing.swift": {
+    "dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoNamesServicing.d",
+    "object": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoNamesServicing.swift.o",
+    "swiftmodule": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoNamesServicing~partial.swiftmodule",
+    "swift-dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoNamesServicing.swiftdeps",
+    "diagnostics": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoNamesServicing.dia"
+  },
+  "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/Sources/GeoClusteringSDK/Services/GeoUtils.swift": {
+    "dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoUtils.d",
+    "object": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoUtils.swift.o",
+    "swiftmodule": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoUtils~partial.swiftmodule",
+    "swift-dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoUtils.swiftdeps",
+    "diagnostics": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoUtils.dia"
+  },
+  "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/Sources/GeoClusteringSDK/Services/SDKLogger.swift": {
+    "dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/SDKLogger.d",
+    "object": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/SDKLogger.swift.o",
+    "swiftmodule": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/SDKLogger~partial.swiftmodule",
+    "swift-dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/SDKLogger.swiftdeps",
+    "diagnostics": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/SDKLogger.dia"
+  },
+  "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/Sources/GeoClusteringSDK/UseCases/GeoClusteringService.swift": {
+    "dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoClusteringService.d",
+    "object": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoClusteringService.swift.o",
+    "swiftmodule": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoClusteringService~partial.swiftmodule",
+    "swift-dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoClusteringService.swiftdeps",
+    "diagnostics": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoClusteringService.dia"
+  },
+  "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/Sources/GeoClusteringSDK/UseCases/GeoClusteringServicing.swift": {
+    "dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoClusteringServicing.d",
+    "object": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoClusteringServicing.swift.o",
+    "swiftmodule": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoClusteringServicing~partial.swiftmodule",
+    "swift-dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoClusteringServicing.swiftdeps",
+    "diagnostics": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/GeoClusteringServicing.dia"
+  },
+  "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/DerivedSources/resource_bundle_accessor.swift": {
+    "dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/resource_bundle_accessor.d",
+    "object": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/resource_bundle_accessor.swift.o",
+    "swiftmodule": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/resource_bundle_accessor~partial.swiftmodule",
+    "swift-dependencies": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/resource_bundle_accessor.swiftdeps",
+    "diagnostics": "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/resource_bundle_accessor.dia"
+  }
+}

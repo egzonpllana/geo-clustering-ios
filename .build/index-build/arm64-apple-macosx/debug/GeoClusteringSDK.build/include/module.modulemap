@@ -1,0 +1,3 @@
+module GeoClusteringSDK {
+    header "/Users/egzonpllana/Documents/GitHub/client-apps/picpocket-ios/PicPocket/LocalLibraries/GeoClusteringSDK/.build/index-build/arm64-apple-macosx/debug/GeoClusteringSDK.build/include/GeoClusteringSDK-Swift.h"
+}
